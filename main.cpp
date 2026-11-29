@@ -69,7 +69,7 @@ void menuMakananBerat(){
 void menuMakananRingan(){
     int pilih, porsi;
     cout << "\n========= Makanan Ringan ==========" << endl;
-    cout << "1. Berry smoothies - Rp 25.000 (250 kkal, 10 gram)" << endl;
+    cout << "1. Berry Smoothies - Rp 25.000 (250 kkal, 10 gram)" << endl;
     cout << "2. Yogurt - Rp 15.000 (150 kkal, 12 gram)" << endl;
     cout << "3. Oat bowl - Rp 20.000 (350 kkal, 12 gram)" << endl;
     cout << "4. Protein bar - Rp 25.000 (230 kkal, 20 gram)" << endl;
