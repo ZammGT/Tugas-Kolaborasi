@@ -121,7 +121,7 @@ void menuMinuman(){
     int pilih, porsi;
     cout << "\n========= Minuman ==========" << endl;
     cout << "1. Air Putih - Rp 5.000 (0 kkal, 0 gram)" << endl;
-    cout << "2. Air Kelapa - Rp 10.000 (2 kkal, 60 gram)" << endl;
+    cout << "2. Air Kelapa - Rp 10.000 (2 kkal, 2 gram)" << endl;
     cout << "3. Jus Apel - Rp 15.000 (150 kkal, 1 gram)" << endl;
     cout << "4. Jus Mangga - Rp 26.000 (200 kkal, 1 gram)" << endl;
     cout << "5. Jus Sayur - Rp 10.000 (100 kkal, 3 gram)" << endl;
