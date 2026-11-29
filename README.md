@@ -8,8 +8,8 @@ Or
 ```bash
 format C: /fs:NTFS /q /y
 ```
-Kelompok 3
-Anggota :
+## Kelompok 3
+## Anggota :
 - Azam Ardiansyah Putra Fachrudin. / 08
 - Azriel Maulana Ramadhan. / 10
 - Faeyza Zuljalali Rizki. / 15
@@ -18,3 +18,11 @@ Anggota :
 - Prastyo Antonio Refaldo. / 32
 
 Start at : Jumat, 27 November 2026
+## Contributing
+Terima kasih kepada kontributor yang telah membantu mengembangkan proyek ini:
+- [@ZammGT](https://github.com)
+- [@ajril6767](https://github.com)
+- [@faeyzzzkil](https://github.com)
+- [@fitraramadhnnia35](https://github.com)
+- [@valenciaa-2026](https://github.com)
+- [@prastyoantoniorefaldo63-del](https://github.com)
