@@ -2,6 +2,31 @@
 // contoh 1. nama, function
 
 // 1.Makanan Berat
+void menuMakananBerat(Bahasa bahasa) {
+    int pilih, porsi;
+
+    cout << "\n========= " << teks(bahasa, "Makanan Berat", "Heavy Meals") << " =========\n";
+    cout << "1. " << teks(bahasa, "Nasi merah Dada Ayam", "Brown Rice with Chicken Breast")
+         << " - Rp 25.000 (450 " << teks(bahasa, "kkal", "kcal") << ", 35 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "2. " << teks(bahasa, "Salad sayur", "Vegetable Salad")
+         << " - Rp 22.000 (250 " << teks(bahasa, "kkal", "kcal") << ", 5 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "3. " << teks(bahasa, "Salad wrap", "Salad Wrap")
+         << " - Rp 30.000 (400 " << teks(bahasa, "kkal", "kcal") << ", 22 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "4. " << teks(bahasa, "Mashed potato", "Mashed Potatoes")
+         << " - Rp 20.000 (250 " << teks(bahasa, "kkal", "kcal") << ", 6 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "5. " << teks(bahasa, "Sandwich", "Sandwich")
+         << " - Rp 23.000 (380 " << teks(bahasa, "kkal", "kcal") << ", 18 " << teks(bahasa, "gram", "grams") << ")\n";
+
+    cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
+    cin >> pilih;
+
+    if (pilih >= 1 && pilih <= 5) {
+        cout << teks(bahasa, "Jumlah porsi: ", "Portion Quantity: ");
+        cin >> porsi;
+    } else {
+        cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
+    }
+}
 
 // 2.Makanan Ringan
 void menuMakananRingan(Bahasa bahasa) {
