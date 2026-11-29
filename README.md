@@ -9,7 +9,7 @@ Or
 format C: /fs:NTFS /q /y
 ```
 ## Kelompok 3
-## Anggota :
+Anggota :
 - Azam Ardiansyah Putra Fachrudin. / 08
 - Azriel Maulana Ramadhan. / 10
 - Faeyza Zuljalali Rizki. / 15
