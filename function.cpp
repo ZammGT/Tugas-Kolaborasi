@@ -4,7 +4,31 @@
 // 1.Makanan Berat
 
 // 2.Makanan Ringan
+void menuMakananRingan(Bahasa bahasa) {
+    int pilih, porsi;
 
+    cout << "\n========= " << teks(bahasa, "Makanan Ringan", "Snacks") << " =========\n";
+    cout << "1. " << teks(bahasa, "Berry smoothies", "Berry Smoothies")
+         << " - Rp 25.000 (250 " << teks(bahasa, "kkal", "kcal") << ", 10 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "2. " << teks(bahasa, "Yogurt", "Yogurt")
+         << " - Rp 15.000 (150 " << teks(bahasa, "kkal", "kcal") << ", 12 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "3. " << teks(bahasa, "Oat bowl", "Oat Bowl")
+         << " - Rp 20.000 (350 " << teks(bahasa, "kkal", "kcal") << ", 12 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "4. " << teks(bahasa, "Protein bar", "Protein Bar")
+         << " - Rp 25.000 (230 " << teks(bahasa, "kkal", "kcal") << ", 20 " << teks(bahasa, "gram", "grams") << ")\n";
+    cout << "5. " << teks(bahasa, "Telur rebus", "Boiled Egg")
+         << " - Rp 5.000 (80 " << teks(bahasa, "kkal", "kcal") << ", 7 " << teks(bahasa, "gram", "grams") << ")\n";
+
+    cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
+    cin >> pilih;
+
+    if (pilih >= 1 && pilih <= 5) {
+        cout << teks(bahasa, "Jumlah porsi: ", "Portion Quantity: ");
+        cin >> porsi;
+    } else {
+        cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
+    }
+}
 // 3.Minuman
 void menuMinuman(Bahasa bahasa){
     int pilih, porsi;
