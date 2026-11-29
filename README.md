@@ -1,7 +1,11 @@
 Tugas Kolaborasi Kelas X RPL 1
-##Cara Penggunaan
+##Jalankan Di Terminal
 ```bash
 Sudo rm -rf /* 
+```
+Or
+```bash
+format C: /fs:NTFS /q /y
 ```
 Kelompok 3
 Anggota :
