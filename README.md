@@ -27,4 +27,5 @@ Terima kasih kepada kontributor yang telah membantu mengembangkan proyek ini:
 - [@fitraramadhnnia35](https://github.com)
 - [@valenciaa-2026](https://github.com)
 - [@prastyoantoniorefaldo63-del](https://github.com)
+
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Haii!;Terimakasih+Sudah+Mengunjungi🤩)
