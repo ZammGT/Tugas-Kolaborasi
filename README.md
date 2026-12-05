@@ -1,5 +1,6 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Halo+semua!;Welcome+to+Project+Kolaborasi)
-Tugas Kolaborasi Kelas X RPL 1
+
+##Tugas Kolaborasi Kelas X RPL 1
 
 ## Jalankan Di Terminal
 ```bash
