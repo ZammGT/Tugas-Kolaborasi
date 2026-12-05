@@ -20,6 +20,8 @@ void bersihkanLayar() {
 int totalHarga = 0;
 int totalKalori = 0;
 float totalProtein = 0;
+int diskon = 0;
+int totalBayar = 0;
 
 void menuMakananBerat(Bahasa bahasa) {
     int pilih, porsi = 0;
@@ -308,10 +310,24 @@ void program(Bahasa bahasa) {
 
         pilihKategori(bahasa);
 
+        // Menghitung diskon
+
+        if (totalHarga >= 100000) {
+            diskon = totalHarga * 1 / 100;
+        } else {
+            
+        }
+
+        totalBayar = totalHarga - diskon;
+
         cout << "\n========="<<
            teks(bahasa,"Note Pembayaran","Payment Receipt") 
            <<"=========="<<endl;
         cout << teks(bahasa,"Total Harga   : Rp ","Total Price: Rp ") << totalHarga << endl;
+        //cout baru
+        cout << teks(bahasa,"Diskon 1%     : Rp ","Discount 1%: Rp ") << diskon << endl;
+        cout << teks(bahasa,"Total Bayar   : Rp ","Final Payment: Rp ") << totalBayar << endl;
+
         cout << teks(bahasa,"Total Kalori  : ","Total Calories: ") << totalKalori << " kkal" << endl;
         cout << teks(bahasa,"Total Protein : ","Total Protein : ") << totalProtein << " gram" << endl;
         
