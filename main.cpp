@@ -20,8 +20,6 @@ void bersihkanLayar() {
 int totalHarga = 0;
 int totalKalori = 0;
 float totalProtein = 0;
-int diskon = 0;
-int totalBayar = 0;
 
 void menuMakananBerat(Bahasa bahasa) {
     int pilih, porsi = 0;
@@ -33,19 +31,19 @@ void menuMakananBerat(Bahasa bahasa) {
     cout << "├────────────────────────────────────────────────────────────────┤\n";
     cout << teks(bahasa,
             "│ [1] Nasi merah Dada Ayam - Rp 25.000 (450 kkal) (35 gram)      │\n",
-            "│ [1] Brown Rice with Chicken Breast - Rp 25.000 (450kcal) (35g) │\n");
+            "│ [1] Chicken Brown Rice Bowl- Rp 25.000 (450 cal) (35 grams)    │\n");
     cout << teks(bahasa,
-            "│ [2] Salad sayur - Rp 22.000 (250 kkal) (5 gram)                │\n",
-            "│ [2] Vegetable Salad - Rp 22.000 (250 kcal) (5 grams)           │\n");
+            "│ [2] Salad Sayur - Rp 22.000 (250 kkal) (5 gram)                │\n",
+            "│ [2] Veggie Salad - Rp 22.000 (250 cal) (5 grams)               │\n");
     cout << teks(bahasa,
-            "│ [3] Salad wrap - Rp 30.000 (400 kkal) (22 gram)                │\n",
-            "│ [3] Salad Wrap - Rp 30.000 (400 kcal) (22 grams)               │\n");
+            "│ [3] Kebab Sayur - Rp 30.000 (400 kkal) (22 gram)                │\n",
+            "│ [3] Salad Wrap - Rp 30.000 (400 cal) (22 grams)                │\n");
     cout << teks(bahasa,
-            "│ [4] Mashed potato - Rp 20.000 (250 kkal) (6 gram)              │\n",
-            "│ [4] Mashed Potatoes - Rp 20.000 (250 kcal) (6 grams)           │\n");
+            "│ [4] Kentang Tumbuk - Rp 20.000 (250 kkal) (6 gram)              │\n",
+            "│ [4] Mashed Potatoes - Rp 20.000 (250 cal) (6 grams)            │\n");
     cout << teks(bahasa,
             "│ [5] Sandwich - Rp 23.000 (380 kkal) (18 gram)                  │\n",
-            "│ [5] Sandwich - Rp 23.000 (380 kcal) (18 grams)                 │\n");
+            "│ [5] Sandwich - Rp 23.000 (380 cal) (18 grams)                  │\n");
     cout << "╰────────────────────────────────────────────────────────────────╯\n";
 
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
@@ -55,11 +53,11 @@ void menuMakananBerat(Bahasa bahasa) {
         cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
         return;
     }
-    cout << teks(bahasa, "Jumlah porsi: ", "Portion Quantity: ");
+    cout << teks(bahasa, "Jumlah porsi: ", "Servings: ");
     cin >> porsi;
     if (porsi <= 0) {
     cout << teks(bahasa, "Jumlah porsi harus lebih dari 0.\n",
-                         "Servings must be greater than 0.\n");
+                         "Servings must be more than 0.\n");
     return;
     }
     if (porsi > 0) {
@@ -100,23 +98,23 @@ void menuMakananRingan(Bahasa bahasa) {
     cout << "╭────────────────────────────────────────────────────╮\n";
     cout << teks(bahasa, 
             "│                      Makanan Ringan                │\n",
-            "│                      Snacks                        │\n");
+            "│                      Snacks                         │\n");
     cout << "├────────────────────────────────────────────────────┤\n";
     cout << teks(bahasa,
-            "│ [1] Edamame rebus - Rp 15.000 (120kkal) (11gram)   │\n", 
-            "│ [1] Boiled Edamame - Rp 15.000 (120kcal) (11grams) │\n");
+            "│ [1] Edamame rebus - Rp 15.000 (120 kkal) (11gram)   │\n", 
+            "│ [1] Boiled Edamame - Rp 15.000 (120 cal) (11grams)  │\n");
     cout << teks(bahasa,
-            "│ [2] Yogurt - Rp 15.000 (150 kkal) (12 gram)        │\n",
-            "│ [2] Yogurt - Rp 15.000 (150 kcal) (12 grams)       │\n");
+            "│ [2] Yogurt - Rp 15.000 (150 kkal) (12 gram)         │\n",
+            "│ [2] Yogurt - Rp 15.000 (150 cal) (12 grams)         │\n");
     cout << teks(bahasa,
-            "│ [3] Tahu Kukus - Rp 20.000 (80 kkal) (8 gram)      │\n",
-            "│ [3] Steamed Tofu - Rp 20.000 (80 kcal) (8 grams)   │\n");
+            "│ [3] Tahu Kukus - Rp 20.000 (80 kkal) (8 gram)       │\n",
+            "│ [3] Steamed Tofu - Rp 20.000 (80 cal) (8 grams)     │\n");
     cout << teks(bahasa, 
-            "│ [4] Pisang - Rp 5.000 (90 kkal) (1 gram)           │\n",
-            "│ [4] Banana - Rp 5.000 (90 kcal) (1 grams)          │\n");
+            "│ [4] Pisang - Rp 5.000 (90 kkal) (1 gram)            │\n",
+            "│ [4] Banana - Rp 5.000 (90 cal) (1 grams)            │\n");
     cout << teks(bahasa, 
-            "│ [5] Telur rebus - Rp 5.000 (80kkal) (7gram)        │\n", 
-            "│ [5] Boiled Egg - Rp 5.000 (80kcal) (7grams)        │\n");
+            "│ [5] Telur rebus - Rp 5.000 (80 kkal) (7gram)        │\n", 
+            "│ [5] Boiled Egg - Rp 5.000 (80 cal) (7grams)         │\n");
     cout << "╰────────────────────────────────────────────────────╯\n";
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
     cin >> pilih;
@@ -125,7 +123,7 @@ void menuMakananRingan(Bahasa bahasa) {
         cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
         return;
     }
-    cout << teks(bahasa, "Jumlah porsi: ", "Portion Quantity: ");
+    cout << teks(bahasa, "Jumlah porsi: ", "Servings: ");
     cin >> porsi;
     if (porsi <= 0) {
     cout << teks(bahasa, "Jumlah porsi harus lebih dari 0.\n",
@@ -174,19 +172,19 @@ void menuMinuman(Bahasa bahasa){
     cout << "├────────────────────────────────────────────────────┤\n";
     cout << teks(bahasa, 
             "│ [1] Air Putih   - Rp 5.000  (0 kkal, 0 gram)       │\n", 
-            "│ [1] Mineral Water - Rp 5.000  (0 kcal, 0 grams)    │\n");
+            "│ [1] Mineral Water - Rp 5.000  (0 cal, 0 grams)     │\n");
     cout << teks(bahasa, 
             "│ [2] Air Kelapa  - Rp 10.000 (2 kkal, 0.2 gram)     │\n", 
-            "│ [2] Coconut Water - Rp 10.000 (2 kcal, 0.2 grams)  │\n");
+            "│ [2] Coconut Water - Rp 10.000 (2 cal, 0.2 grams)   │\n");
     cout << teks(bahasa, 
             "│ [3] Jus Apel    - Rp 15.000 (150 kkal, 1 gram)     │\n", 
-            "│ [3] Apple Juice   - Rp 15.000 (150 kcal, 1 gram)   │\n");
+            "│ [3] Apple Juice   - Rp 15.000 (150 cal, 1 gram)    │\n");
     cout << teks(bahasa, 
             "│ [4] Jus Mangga  - Rp 26.000 (200 kkal, 1 gram)     │\n", 
-            "│ [4] Mango Juice   - Rp 26.000 (200 kcal, 1 gram)   │\n");
+            "│ [4] Mango Juice   - Rp 26.000 (200 cal, 1 gram)    │\n");
     cout << teks(bahasa, 
             "│ [5] Jus Sayur   - Rp 10.000 (100 kkal, 3 gram)     │\n", 
-            "│ [5] Vegetable Juice - Rp 10.000 (100 kcal, 3 grams)│\n");
+            "│ [5] Vegetable Juice - Rp 10.000 (100 cal, 3 grams) │\n");
     cout << "╰────────────────────────────────────────────────────╯\n";
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
     cin >> pilih;
@@ -194,11 +192,11 @@ void menuMinuman(Bahasa bahasa){
         cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
         return;
     }
-    cout << teks(bahasa, "Jumlah porsi: ", "Portion Quantity: ");
+    cout << teks(bahasa, "Jumlah porsi: ", "Servings: ");
     cin >> porsi;
     if (porsi <= 0) {
     cout << teks(bahasa, "Jumlah porsi harus lebih dari 0.\n",
-                         "Servings must be greater than 0.\n");
+                         "Servings must be more than 0.\n");
     return;
     }
     if (porsi > 0) {
@@ -310,24 +308,10 @@ void program(Bahasa bahasa) {
 
         pilihKategori(bahasa);
 
-        // Menghitung diskon
-
-        if (totalHarga >= 100000) {
-            diskon = totalHarga * 1 / 100;
-        } else {
-            
-        }
-
-        totalBayar = totalHarga - diskon;
-
         cout << "\n========="<<
            teks(bahasa,"Note Pembayaran","Payment Receipt") 
            <<"=========="<<endl;
         cout << teks(bahasa,"Total Harga   : Rp ","Total Price: Rp ") << totalHarga << endl;
-        //cout baru
-        cout << teks(bahasa,"Diskon 1%     : Rp ","Discount 1%: Rp ") << diskon << endl;
-        cout << teks(bahasa,"Total Bayar   : Rp ","Final Payment: Rp ") << totalBayar << endl;
-
         cout << teks(bahasa,"Total Kalori  : ","Total Calories: ") << totalKalori << " kkal" << endl;
         cout << teks(bahasa,"Total Protein : ","Total Protein : ") << totalProtein << " gram" << endl;
         
