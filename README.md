@@ -27,3 +27,8 @@ Terima kasih kepada kontributor yang telah membantu mengembangkan proyek ini:
 - [@fitraramadhnnia35](https://github.com)
 - [@valenciaa-2026](https://github.com)
 - [@prastyoantoniorefaldo63-del](https://github.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZammGT/Tugas-Kolaborasi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZammGT/Tugas-Kolaborasi/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/ZammGT/Tugas-Kolaborasi/output/github-contribution-grid-snake.svg" />
+</picture>
