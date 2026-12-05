@@ -20,7 +20,8 @@ void bersihkanLayar() {
 int totalHarga = 0;
 int totalKalori = 0;
 float totalProtein = 0;
-
+int diskon = 0;
+int totalBayar = 0;
 void menuMakananBerat(Bahasa bahasa) {
     int pilih, porsi = 0;
 
@@ -98,23 +99,23 @@ void menuMakananRingan(Bahasa bahasa) {
     cout << "╭────────────────────────────────────────────────────╮\n";
     cout << teks(bahasa, 
             "│                      Makanan Ringan                │\n",
-            "│                      Snacks                         │\n");
+            "│                      Snacks                        │\n");
     cout << "├────────────────────────────────────────────────────┤\n";
     cout << teks(bahasa,
-            "│ [1] Edamame rebus - Rp 15.000 (120 kkal) (11gram)   │\n", 
-            "│ [1] Boiled Edamame - Rp 15.000 (120 cal) (11grams)  │\n");
+            "│ [1] Edamame rebus - Rp 15.000 (120 kkal) (11gram)  │\n", 
+            "│ [1] Boiled Edamame - Rp 15.000 (120 cal) (11grams) │\n");
     cout << teks(bahasa,
-            "│ [2] Yogurt - Rp 15.000 (150 kkal) (12 gram)         │\n",
-            "│ [2] Yogurt - Rp 15.000 (150 cal) (12 grams)         │\n");
+            "│ [2] Yogurt - Rp 15.000 (150 kkal) (12 gram)        │\n",
+            "│ [2] Yogurt - Rp 15.000 (150 cal) (12 grams)        │\n");
     cout << teks(bahasa,
-            "│ [3] Tahu Kukus - Rp 20.000 (80 kkal) (8 gram)       │\n",
-            "│ [3] Steamed Tofu - Rp 20.000 (80 cal) (8 grams)     │\n");
+            "│ [3] Tahu Kukus - Rp 20.000 (80 kkal) (8 gram)      │\n",
+            "│ [3] Steamed Tofu - Rp 20.000 (80 cal) (8 grams)    │\n");
     cout << teks(bahasa, 
-            "│ [4] Pisang - Rp 5.000 (90 kkal) (1 gram)            │\n",
-            "│ [4] Banana - Rp 5.000 (90 cal) (1 grams)            │\n");
+            "│ [4] Pisang - Rp 5.000 (90 kkal) (1 gram)           │\n",
+            "│ [4] Banana - Rp 5.000 (90 cal) (1 grams)           │\n");
     cout << teks(bahasa, 
-            "│ [5] Telur rebus - Rp 5.000 (80 kkal) (7gram)        │\n", 
-            "│ [5] Boiled Egg - Rp 5.000 (80 cal) (7grams)         │\n");
+            "│ [5] Telur rebus - Rp 5.000 (80 kkal) (7gram)       │\n", 
+            "│ [5] Boiled Egg - Rp 5.000 (80 cal) (7grams)        │\n");
     cout << "╰────────────────────────────────────────────────────╯\n";
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
     cin >> pilih;
@@ -275,7 +276,7 @@ void pilihKategori(Bahasa bahasa) {
         cin >> tambah;
 
         if (tambah != 'y' && tambah != 'Y') {
-        break;                // keluar dari loop
+        break;
     }
   }
 }
