@@ -1,3 +1,4 @@
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Halo+semua!;Welcome+to+Project+Kolaborasi)
 Tugas Kolaborasi Kelas X RPL 1
 
 ## Jalankan Di Terminal
@@ -8,7 +9,6 @@ Or
 ```bash
 format C: /fs:NTFS /q /y
 ```
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Halo+semua!;Welcome+to+Project+Kolaborasi)
 ## Kelompok 3
 Anggota :
 - Azam Ardiansyah Putra Fachrudin. / 08
@@ -27,8 +27,4 @@ Terima kasih kepada kontributor yang telah membantu mengembangkan proyek ini:
 - [@fitraramadhnnia35](https://github.com)
 - [@valenciaa-2026](https://github.com)
 - [@prastyoantoniorefaldo63-del](https://github.com)
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZammGT/Tugas-Kolaborasi/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZammGT/Tugas-Kolaborasi/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/ZammGT/Tugas-Kolaborasi/output/github-contribution-grid-snake.svg" />
-</picture>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Haii!;Terimakasih+Sudah+Mengunjungi🤩)
