@@ -20,6 +20,8 @@ Anggota :
 - Prastyo Antonio Refaldo. / 32
 
 Start at : Jumat, 27 November 2026
+End at : Minggu, 6 Desember 2026
+
 ## Contributing
 Terima kasih kepada kontributor yang telah membantu mengembangkan proyek ini:
 - [@ZammGT](https://github.com)
