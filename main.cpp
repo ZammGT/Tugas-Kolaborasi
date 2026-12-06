@@ -23,6 +23,15 @@ float totalProtein = 0;
 int diskon = 0;
 int totalBayar = 0;
 
+int inputAngka(Bahasa bahasa){
+    int angka;
+    while(!(cin>>angka)){
+    cin.clear();
+    cin.ignore(10000,'\n');
+    cout<< teks(bahasa,"Harus Angka :","Must be a number: ");
+    }
+    return angka;
+}
 void menuMakananBerat(Bahasa bahasa) {
     int pilih, porsi = 0;
 
@@ -38,10 +47,10 @@ void menuMakananBerat(Bahasa bahasa) {
             "│ [2] Salad Sayur - Rp 22.000 (250 kkal) (5 gram)                │\n",
             "│ [2] Veggie Salad - Rp 22.000 (250 cal) (5 grams)               │\n");
     cout << teks(bahasa,
-            "│ [3] Kebab Sayur - Rp 30.000 (400 kkal) (22 gram)                │\n",
+            "│ [3] Kebab Sayur - Rp 30.000 (400 kkal) (22 gram)               │\n",
             "│ [3] Salad Wrap - Rp 30.000 (400 cal) (22 grams)                │\n");
     cout << teks(bahasa,
-            "│ [4] Kentang Tumbuk - Rp 20.000 (250 kkal) (6 gram)              │\n",
+            "│ [4] Kentang Tumbuk - Rp 20.000 (250 kkal) (6 gram)             │\n",
             "│ [4] Mashed Potatoes - Rp 20.000 (250 cal) (6 grams)            │\n");
     cout << teks(bahasa,
             "│ [5] Sandwich - Rp 23.000 (380 kkal) (18 gram)                  │\n",
@@ -49,14 +58,15 @@ void menuMakananBerat(Bahasa bahasa) {
     cout << "╰────────────────────────────────────────────────────────────────╯\n";
 
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
-    cin >> pilih;
+    pilih = inputAngka(bahasa);
 
     if (pilih < 1 || pilih > 5) {
         cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
         return;
     }
     cout << teks(bahasa, "Jumlah porsi: ", "Servings: ");
-    cin >> porsi;
+    porsi = inputAngka(bahasa);
+
     if (porsi <= 0) {
     cout << teks(bahasa, "Jumlah porsi harus lebih dari 0.\n",
                          "Servings must be more than 0.\n");
@@ -99,7 +109,7 @@ void menuMakananRingan(Bahasa bahasa) {
 
     cout << "╭────────────────────────────────────────────────────╮\n";
     cout << teks(bahasa, 
-            "│                      Makanan Ringan                │\n",
+            "│                   Makanan Ringan                   │\n",
             "│                      Snacks                        │\n");
     cout << "├────────────────────────────────────────────────────┤\n";
     cout << teks(bahasa,
@@ -119,14 +129,14 @@ void menuMakananRingan(Bahasa bahasa) {
             "│ [5] Boiled Egg - Rp 5.000 (80 cal) (7grams)        │\n");
     cout << "╰────────────────────────────────────────────────────╯\n";
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
-    cin >> pilih;
+    pilih = inputAngka(bahasa);
 
     if (pilih < 1 || pilih > 5) {
         cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
         return;
     }
     cout << teks(bahasa, "Jumlah porsi: ", "Servings: ");
-    cin >> porsi;
+    porsi = inputAngka(bahasa);
     if (porsi <= 0) {
     cout << teks(bahasa, "Jumlah porsi harus lebih dari 0.\n",
                          "Servings must be greater than 0.\n");
@@ -189,13 +199,13 @@ void menuMinuman(Bahasa bahasa){
             "│ [5] Vegetable Juice - Rp 10.000 (100 cal, 3 grams) │\n");
     cout << "╰────────────────────────────────────────────────────╯\n";
     cout << teks(bahasa, "Pilih (1-5): ", "Choose (1-5): ");
-    cin >> pilih;
+    pilih = inputAngka(bahasa);
     if (pilih < 1 || pilih > 5) {
         cout << teks(bahasa, "Pilih Kategori Yang Valid\n", "Choose a Valid Category\n");
         return;
     }
     cout << teks(bahasa, "Jumlah porsi: ", "Servings: ");
-    cin >> porsi;
+    porsi = inputAngka(bahasa);
     if (porsi <= 0) {
     cout << teks(bahasa, "Jumlah porsi harus lebih dari 0.\n",
                          "Servings must be more than 0.\n");
@@ -254,7 +264,7 @@ void pilihKategori(Bahasa bahasa) {
                 "│ [3] Drink                                        │\n");
         cout << "╰──────────────────────────────────────────────────╯\n";
         cout << teks(bahasa, "Pilih kategori (1-3): ", "Choose Category (1-3): ");
-        cin >> kate;
+        kate = inputAngka(bahasa);
 
         if(kate == 1) {
             menuMakananBerat(bahasa);
@@ -302,11 +312,14 @@ void tampilkanTUI() {
 
 void program(Bahasa bahasa) {
     char ulang;
+    
     do {
         bersihkanLayar();
         totalHarga = 0;
         totalKalori = 0;
         totalProtein = 0;
+        totalBayar = 0;
+        diskon = 0;
 
         pilihKategori(bahasa);
         if (totalHarga >= 100000) {
@@ -324,20 +337,20 @@ void program(Bahasa bahasa) {
                 "  Total Harga    : Rp ", 
                 "  Total Price    : Rp ") << totalHarga << "\n";
         cout << teks(bahasa, 
-                "  Diskon      : Rp ", 
-                "  Discount    : Rp ") << diskon << "\n";
+                "  Diskon         : Rp ", 
+                "  Discount       : Rp ") << diskon << "\n";
         cout << "├──────────────────────────────────────────────────┤\n";
         cout << teks(bahasa, 
-                "  TOTAL BAYAR    : Rp ", 
-                "  FINAL PAYMENT  : Rp ") << totalBayar << "\n";
+                "  Total Bayar    : Rp ", 
+                "  Final Payment  : Rp ") << totalBayar << "\n";
 
         cout << "├──────────────────────────────────────────────────┤\n";
         cout << teks(bahasa, 
                 "  Total Kalori   : ", 
-                "  Total Calories : ") << totalKalori << " kkal\n";
+                "  Total Calories : ") << totalKalori << teks(bahasa," kkal\n"," cal\n");
         cout << teks(bahasa, 
                 "  Total Protein  : ", 
-                "  Total Protein  : ") << totalProtein << " gram\n";
+                "  Total Protein  : ") << totalProtein << teks(bahasa, " gram\n", " grams\n");
 
         cout << "╭──────────────────────────────────────────────────╮\n";
         cout << teks(bahasa, 
