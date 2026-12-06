@@ -308,16 +308,20 @@ void program(Bahasa bahasa) {
         totalProtein = 0;
 
         pilihKategori(bahasa);
+        if (totalHarga >= 100000) {
+            diskon = totalHarga * 1 / 100;
+        }
+        totalBayar = totalHarga - diskon;
 
         cout << "\n========="<<
            teks(bahasa,"Note Pembayaran","Payment Receipt") 
            <<"=========="<<endl;
         cout << teks(bahasa,"Total Harga   : Rp ","Total Price: Rp ") << totalHarga << endl;
+        cout << teks(bahasa,"Diskon 1%     : Rp ","Discount 1%: Rp ") << diskon << endl;
+        cout << teks(bahasa,"Total Bayar   : Rp ","Final Payment: Rp ") << totalBayar << endl;
+
         cout << teks(bahasa,"Total Kalori  : ","Total Calories: ") << totalKalori << " kkal" << endl;
         cout << teks(bahasa,"Total Protein : ","Total Protein : ") << totalProtein << " gram" << endl;
-        
-        cout << teks(bahasa,"\nApakah Anda Ingin Mengulang Pesanan (y/n)? ","\nWould you like to repeat your order?");
-        cin >> ulang;
     } while (ulang == 'y' || ulang == 'Y');
     cout << teks(bahasa, "\nTerima kasih sudah membeli!", "\nThank you for your purchase!") << endl;
 }
