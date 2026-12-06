@@ -22,6 +22,7 @@ int totalKalori = 0;
 float totalProtein = 0;
 int diskon = 0;
 int totalBayar = 0;
+
 void menuMakananBerat(Bahasa bahasa) {
     int pilih, porsi = 0;
 
@@ -313,17 +314,39 @@ void program(Bahasa bahasa) {
         }
         totalBayar = totalHarga - diskon;
 
-        cout << "\n========="<<
-           teks(bahasa,"Note Pembayaran","Payment Receipt") 
-           <<"=========="<<endl;
-        cout << teks(bahasa,"Total Harga   : Rp ","Total Price: Rp ") << totalHarga << endl;
-        cout << teks(bahasa,"Diskon 1%     : Rp ","Discount 1%: Rp ") << diskon << endl;
-        cout << teks(bahasa,"Total Bayar   : Rp ","Final Payment: Rp ") << totalBayar << endl;
+        cout << "\n╭──────────────────────────────────────────────────╮\n";
+        cout << teks(bahasa, 
+                "│                 STRUK PEMBAYARAN                 │\n", 
+                "│                 PAYMENT RECEIPT                  │\n");
+        cout << "╰──────────────────────────────────────────────────╯\n";
 
-        cout << teks(bahasa,"Total Kalori  : ","Total Calories: ") << totalKalori << " kkal" << endl;
-        cout << teks(bahasa,"Total Protein : ","Total Protein : ") << totalProtein << " gram" << endl;
+        cout << teks(bahasa, 
+                "  Total Harga    : Rp ", 
+                "  Total Price    : Rp ") << totalHarga << "\n";
+        cout << teks(bahasa, 
+                "  Diskon      : Rp ", 
+                "  Discount    : Rp ") << diskon << "\n";
+        cout << "├──────────────────────────────────────────────────┤\n";
+        cout << teks(bahasa, 
+                "  TOTAL BAYAR    : Rp ", 
+                "  FINAL PAYMENT  : Rp ") << totalBayar << "\n";
+
+        cout << "├──────────────────────────────────────────────────┤\n";
+        cout << teks(bahasa, 
+                "  Total Kalori   : ", 
+                "  Total Calories : ") << totalKalori << " kkal\n";
+        cout << teks(bahasa, 
+                "  Total Protein  : ", 
+                "  Total Protein  : ") << totalProtein << " gram\n";
+
+        cout << "╭──────────────────────────────────────────────────╮\n";
+        cout << teks(bahasa, 
+                "│          Terima Kasih Sudah Berbelanja!          │\n", 
+                "│            Thank You For Shopping!               │\n");
+        cout << "╰──────────────────────────────────────────────────╯\n";
+        cout << teks(bahasa, "\nBuat transaksi baru (y/n)? ", "\nCreate new transaction (y/n)? ");
+        cin >> ulang;
     } while (ulang == 'y' || ulang == 'Y');
-    cout << teks(bahasa, "\nTerima kasih sudah membeli!", "\nThank you for your purchase!") << endl;
 }
 
 int main() {
